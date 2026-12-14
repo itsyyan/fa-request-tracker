@@ -1,0 +1,6 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+# Generated database (recreate with scripts/seed_data.R)
+data/*.sqlite
